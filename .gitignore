@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.mp4
+.venv/
+voices/
+__pycache__/
+*.part
